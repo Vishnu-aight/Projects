@@ -4,7 +4,8 @@ This project is a simple yet powerful Retrieval-Augmented Generation (RAG) pipel
 
 ## Demo
 
-![Application Screenshot](image_0fcdac.png)
+<img width="2559" height="879" alt="image" src="https://github.com/user-attachments/assets/61d5b420-acea-4805-adf7-710c8e8297c1" />
+
 
 ## Features
 
